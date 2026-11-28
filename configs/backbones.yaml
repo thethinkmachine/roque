@@ -1,0 +1,7 @@
+# Candidate encoders to benchmark, not a ranking. Check model cards, licenses,
+# supported languages, embedding dimensions, memory and inference throughput.
+backbones:
+  - id: BAAI/bge-base-en-v1.5
+    role: strong English retrieval-style baseline
+  - id: Qwen/Qwen3-Embedding-0.6B
+    role: newer multilingual/general embedding candidate; benchmark before adoption

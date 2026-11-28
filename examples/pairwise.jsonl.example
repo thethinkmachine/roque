@@ -1,0 +1,2 @@
+{"prompt_id":"p001","prompt":"Explain photosynthesis simply.","model_a":"provider/model-premium","model_b":"provider/model-budget","winner":"a"}
+{"prompt_id":"p002","prompt":"What is 2 + 2?","model_a":"provider/model-premium","model_b":"provider/model-budget","winner":"b"}

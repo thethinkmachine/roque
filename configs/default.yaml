@@ -1,0 +1,28 @@
+seed: 42
+encoder:
+  model_name: BAAI/bge-base-en-v1.5
+  revision: null   # set to a commit hash or tag to pin the encoder weights
+  max_length: 512
+  batch_size: 32
+  normalize_embeddings: true
+model:
+  model_embedding_dim: 128
+  hidden_dim: 256
+  dropout: 0.10
+training:
+  epochs: 10
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  batch_size: 64
+  patience: 3
+  validation_fraction: 0.15
+  test_fraction: 0.15
+  threshold_target_share: 0.50
+routing:
+  candidates:
+    - id: provider/model-premium
+      cost_per_1k_tokens: 0.010
+      relative_strength: 1.0
+    - id: provider/model-budget
+      cost_per_1k_tokens: 0.001
+      relative_strength: 0.7

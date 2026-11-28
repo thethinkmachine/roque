@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+message: "If you use ROQUE, cite the repository and the specific release/commit."
+title: "ROQUE: Routing Over Query-conditioned Utility Estimates"
+type: software
+version: 2.0.0
