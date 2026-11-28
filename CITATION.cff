@@ -2,4 +2,8 @@ cff-version: 1.2.0
 message: "If you use ROQUE, cite the repository and the specific release/commit."
 title: "ROQUE: Routing Over Query-conditioned Utility Estimates"
 type: software
+authors:
+  - family-names: Chaubey
+    given-names: Shreyan
 version: 2.0.0
+license: Apache-2.0
